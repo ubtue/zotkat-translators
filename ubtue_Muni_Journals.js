@@ -9,7 +9,7 @@
 	"inRepository": true,
 	"translatorType": 4,
 	"browserSupport": "gcsibv",
-	"lastUpdated": "2026-11-30 16:00:25"
+	"lastUpdated": "2026-11-30 16:02:49"
 }
 
 /*
@@ -133,5 +133,165 @@ async function scrape(doc, url = doc.location.href) {
 
 /** BEGIN TEST CASES **/
 var testCases = [
+	{
+		"type": "web",
+		"url": "https://journals.phil.muni.cz/religio/article/view/44092",
+		"items": [
+			{
+				"itemType": "journalArticle",
+				"title": "Religionistické i lidské vzpomínání na Ivana Štampacha mezi Brnem, Pardubicemi a Prahou",
+				"creators": [
+					{
+						"firstName": "Luboš",
+						"lastName": "Bělka",
+						"creatorType": "author"
+					},
+					{
+						"firstName": "Tomáš",
+						"lastName": "Bubík",
+						"creatorType": "author"
+					},
+					{
+						"firstName": "Dušan",
+						"lastName": "Lužný",
+						"creatorType": "author"
+					},
+					{
+						"firstName": "Miloš",
+						"lastName": "Mrázek",
+						"creatorType": "author"
+					},
+					{
+						"firstName": "Dalibor",
+						"lastName": "Papoušek",
+						"creatorType": "author"
+					},
+					{
+						"firstName": "Jitka",
+						"lastName": "Schlichtsová",
+						"creatorType": "author"
+					},
+					{
+						"firstName": "Jan",
+						"lastName": "Sušer",
+						"creatorType": "author"
+					},
+					{
+						"firstName": "Zdeněk",
+						"lastName": "Vojtíšek",
+						"creatorType": "author"
+					}
+				],
+				"date": "2026/07/21",
+				"DOI": "10.5817/Rel2026-44092",
+				"ISSN": "2336-4475",
+				"issue": "1",
+				"journalAbbreviation": "Religio",
+				"language": "cs",
+				"libraryCatalog": "journals.phil.muni.cz",
+				"pages": "197-205",
+				"publicationTitle": "Religio",
+				"rights": "Copyright © 2026 Religio",
+				"url": "https://journals.phil.muni.cz/religio/article/view/44092",
+				"volume": "34",
+				"attachments": [
+					{
+						"title": "Snapshot",
+						"mimeType": "text/html"
+					}
+				],
+				"tags": [
+					{
+						"tag": "Ivan"
+					},
+					{
+						"tag": "Štampach"
+					},
+					{
+						"tag": "Štampach, Ivan"
+					}
+				],
+				"notes": [
+					{
+						"note": "orcid:0000-0001-8437-4066 | Luboš Bělka | taken from website"
+					},
+					{
+						"note": "orcid:0000-0002-0914-9229 | Tomáš Bubík | taken from website"
+					},
+					{
+						"note": "orcid:0000-0002-8875-2068 | Dalibor Papoušek | taken from website"
+					},
+					{
+						"note": "orcid:0009-0007-7599-3675 | Jitka Schlichtsová | taken from website"
+					},
+					{
+						"note": "orcid:0000-0001-9820-3495 | Zdeněk Vojtíšek | taken from website"
+					},
+					"handle:https://hdl.handle.net/11222.digilib/digilib.84334"
+				],
+				"seeAlso": []
+			}
+		]
+	},
+	{
+		"type": "web",
+		"url": "https://journals.phil.muni.cz/religio/article/view/43050",
+		"items": [
+			{
+				"itemType": "journalArticle",
+				"title": "Perspectives on martyrdom among medieval Franciscans in Asia",
+				"creators": [
+					{
+						"firstName": "Jana",
+						"lastName": "Valtrová",
+						"creatorType": "author"
+					}
+				],
+				"date": "2026/06/30",
+				"DOI": "10.5817/Rel2026-43050",
+				"ISSN": "2336-4475",
+				"abstractNote": "The paper analyzes perspectives on martyrdom in Franciscan letters and accounts regarding Christian missions in Asia during the 13th and 14th centuries. The accounts include, among others, those of William of Rubruck, John of Plano Carpini, John of Montecorvino, Andrew of Perugia, and Pascal of Vittoria. The aim of this analysis is to explore the authors' views on the martyrdom of their fellow friars but also on martyrdom as a potential and/or desirable part of their own mission. The paper points out a variety of attitudes to martyrdom, ranging from an explicit desire to silent rejection, and considers the discourses of memories of martyr death around medieval Asia, outside the regions under direct Muslim rule.",
+				"issue": "1",
+				"journalAbbreviation": "Religio",
+				"language": "en",
+				"libraryCatalog": "journals.phil.muni.cz",
+				"pages": "9-29",
+				"publicationTitle": "Religio",
+				"rights": "Copyright ©",
+				"url": "https://journals.phil.muni.cz/religio/article/view/43050",
+				"volume": "34",
+				"attachments": [
+					{
+						"title": "Snapshot",
+						"mimeType": "text/html"
+					}
+				],
+				"tags": [
+					{
+						"tag": "Christian missions to Asia"
+					},
+					{
+						"tag": "Christian-Muslim encounter"
+					},
+					{
+						"tag": "Franciscans"
+					},
+					{
+						"tag": "Mongolian empire"
+					},
+					{
+						"tag": "martyrdom"
+					}
+				],
+				"notes": [
+					{
+						"note": "orcid:0000-0003-4660-6086 | Jana Valtrová | taken from website"
+					},
+					"handle:https://hdl.handle.net/11222.digilib/digilib.84324"
+				],
+				"seeAlso": []
+			}
+		]
+	}
 ]
 /** END TEST CASES **/
