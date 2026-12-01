@@ -9,7 +9,7 @@
 	"inRepository": true,
 	"translatorType": 4,
 	"browserSupport": "gcsibv",
-	"lastUpdated": "2026-11-18 12:46:30"
+	"lastUpdated": "2026-12-01 15:04:41"
 }
 
 /*
@@ -626,7 +626,7 @@ function invokeEMTranslator(doc) {
 				i.tags.push("RezensionstagPica");
 			}
 		}
-		if (['2177-952X'].includes(i.ISSN)) {
+		if (['2177-952X', '1677-1222'].includes(i.ISSN)) {
 			let abstractSection = ZU.xpathText(doc, '//section[@class="item abstract"]/p');
 			if (abstractSection && !i.abstractNote) {
 				i.abstractNote = abstractSection;
