@@ -9,7 +9,7 @@
 	"inRepository": true,
 	"translatorType": 4,
 	"browserSupport": "gcsibv",
-	"lastUpdated": "2026-11-30 16:02:49"
+	"lastUpdated": "2026-12-01 09:01:11"
 }
 
 /*
@@ -95,7 +95,7 @@ function getOrcids (doc, item) {
 function getKeywords (doc, item) {
 	let keywordsElement = doc.querySelector('section.keywords');
 	if (keywordsElement) {
-		let keywords = keywordsElement?.textContent?.replace(/Klíčová\s*slova:\s*/i, '')?.split(/;/);
+		let keywords = keywordsElement?.textContent?.replace(/(Klíčová\s*slova|Keywords):\s*/i, '')?.split(/;/);
 		keywords.forEach(keyword => {
 			item.tags.push(ZU.trim(keyword));
 		})
