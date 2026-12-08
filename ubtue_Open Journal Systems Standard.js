@@ -9,7 +9,7 @@
 	"inRepository": true,
 	"translatorType": 4,
 	"browserSupport": "gcsibv",
-	"lastUpdated": "2026-12-01 15:04:41"
+	"lastUpdated": "2026-12-08 12:54:31"
 }
 
 /*
@@ -793,6 +793,12 @@ function invokeEMTranslator(doc) {
 			let uriElement = doc.querySelector('meta[name="DC.Identifier.URI"]');
 			if (uriElement) {
 				i.url = uriElement.getAttribute('content');
+			}
+		}
+		if (i.ISSN == "2194-4024") {
+			let urnElement = doc.querySelector('meta[name="DC.Identifier.URN"]');
+			if (urnElement) {
+				i.notes.push(urnElement.getAttribute('content'));
 			}
 		}
 		if (i.tags[1] == undefined && ZU.xpath(doc, '//section[@class="item keywords"]')[0]
